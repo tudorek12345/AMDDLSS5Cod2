@@ -7,7 +7,7 @@ if "%~1"=="" (
 set "STOCK_HELPER=%~f1"
 set "HELPER_SRC=%~dp0"
 set "HELPER_OUT=%~dp0..\out\helper-2.5"
-call "C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Auxiliary\Build\vcvars64.bat" >nul
+call "%~dp0..\msvc-env.cmd" x64
 if errorlevel 1 exit /b 1
 if not exist "%HELPER_OUT%" mkdir "%HELPER_OUT%"
 pushd "%HELPER_OUT%"

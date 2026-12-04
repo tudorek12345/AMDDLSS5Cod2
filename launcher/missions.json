@@ -1,0 +1,191 @@
+[
+  {
+    "Id": "moscow",
+    "Name": "Red Army Training",
+    "Campaign": "Soviet",
+    "Chapter": "The Winter War",
+    "Number": 1
+  },
+  {
+    "Id": "demolition",
+    "Name": "Demolition",
+    "Campaign": "Soviet",
+    "Chapter": "The Winter War",
+    "Number": 2
+  },
+  {
+    "Id": "decoytrenches",
+    "Name": "The Diversionary Raid",
+    "Campaign": "British",
+    "Chapter": "The Battle of El Alamein",
+    "Number": 3
+  },
+  {
+    "Id": "decoytown",
+    "Name": "Holding the Line",
+    "Campaign": "British",
+    "Chapter": "The Battle of El Alamein",
+    "Number": 4
+  },
+  {
+    "Id": "elalamein",
+    "Name": "Operation Supercharge",
+    "Campaign": "British",
+    "Chapter": "The Battle of El Alamein",
+    "Number": 5
+  },
+  {
+    "Id": "eldaba",
+    "Name": "The End of the Beginning",
+    "Campaign": "British",
+    "Chapter": "The Battle of El Alamein",
+    "Number": 6
+  },
+  {
+    "Id": "tankhunt",
+    "Name": "Repairing the Wire",
+    "Campaign": "Soviet",
+    "Chapter": "Not One Step Backwards!",
+    "Number": 7
+  },
+  {
+    "Id": "trainyard",
+    "Name": "Railroad Station No. 1",
+    "Campaign": "Soviet",
+    "Chapter": "Not One Step Backwards!",
+    "Number": 8
+  },
+  {
+    "Id": "downtown_assault",
+    "Name": "Downtown Assault",
+    "Campaign": "Soviet",
+    "Chapter": "Fortress Stalingrad",
+    "Number": 9
+  },
+  {
+    "Id": "cityhall",
+    "Name": "Stalingrad City Hall",
+    "Campaign": "Soviet",
+    "Chapter": "Fortress Stalingrad",
+    "Number": 10
+  },
+  {
+    "Id": "downtown_sniper",
+    "Name": "Comrade Sniper",
+    "Campaign": "Soviet",
+    "Chapter": "Fortress Stalingrad",
+    "Number": 11
+  },
+  {
+    "Id": "libya",
+    "Name": "Crusader Charge",
+    "Campaign": "British",
+    "Chapter": "The Tank Squadrons",
+    "Number": 12
+  },
+  {
+    "Id": "88ridge",
+    "Name": "88 Ridge",
+    "Campaign": "British",
+    "Chapter": "The Tank Squadrons",
+    "Number": 13
+  },
+  {
+    "Id": "toujane_ride",
+    "Name": "Armored Car Escape",
+    "Campaign": "British",
+    "Chapter": "Rommel's Last Stand",
+    "Number": 14
+  },
+  {
+    "Id": "toujane",
+    "Name": "Retaking Toujane",
+    "Campaign": "British",
+    "Chapter": "Rommel's Last Stand",
+    "Number": 15
+  },
+  {
+    "Id": "matmata",
+    "Name": "Assault on Matmata",
+    "Campaign": "British",
+    "Chapter": "Rommel's Last Stand",
+    "Number": 16
+  },
+  {
+    "Id": "duhoc_assault",
+    "Name": "The Battle of Pointe du Hoc",
+    "Campaign": "American",
+    "Chapter": "D-Day",
+    "Number": 17
+  },
+  {
+    "Id": "duhoc_defend",
+    "Name": "Defending the Pointe",
+    "Campaign": "American",
+    "Chapter": "D-Day",
+    "Number": 18
+  },
+  {
+    "Id": "silotown_assault",
+    "Name": "The Silo",
+    "Campaign": "American",
+    "Chapter": "D-Day",
+    "Number": 19
+  },
+  {
+    "Id": "beltot",
+    "Name": "Prisoners of War",
+    "Campaign": "British",
+    "Chapter": "The Battle for Caen",
+    "Number": 20
+  },
+  {
+    "Id": "crossroads",
+    "Name": "The Crossroads",
+    "Campaign": "British",
+    "Chapter": "The Battle for Caen",
+    "Number": 21
+  },
+  {
+    "Id": "newvillers",
+    "Name": "The Tiger",
+    "Campaign": "British",
+    "Chapter": "The Battle for Caen",
+    "Number": 22
+  },
+  {
+    "Id": "breakout",
+    "Name": "The Brigade Box",
+    "Campaign": "British",
+    "Chapter": "The Battle for Caen",
+    "Number": 23
+  },
+  {
+    "Id": "bergstein",
+    "Name": "Bergstein",
+    "Campaign": "American",
+    "Chapter": "Hill 400",
+    "Number": 24
+  },
+  {
+    "Id": "hill400_assault",
+    "Name": "Rangers Lead The Way",
+    "Campaign": "American",
+    "Chapter": "Hill 400",
+    "Number": 25
+  },
+  {
+    "Id": "hill400_defend",
+    "Name": "The Battle for Hill 400",
+    "Campaign": "American",
+    "Chapter": "Hill 400",
+    "Number": 26
+  },
+  {
+    "Id": "rhine",
+    "Name": "The Crossing Point",
+    "Campaign": "American",
+    "Chapter": "Crossing the Rhine",
+    "Number": 27
+  }
+]

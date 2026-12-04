@@ -1,7 +1,7 @@
 @echo off
 setlocal
 pushd "%~dp0"
-call "C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Auxiliary\Build\vcvars32.bat" >nul
+call "%~dp0msvc-env.cmd" x86
 if errorlevel 1 exit /b 1
 if not exist out mkdir out
 set "COD2_HOOK=dependencies\minhook-1.3.4"
