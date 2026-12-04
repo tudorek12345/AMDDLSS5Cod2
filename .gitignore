@@ -1,0 +1,12 @@
+/bridge/out/
+__pycache__/
+*.obj
+*.pdb
+*.log
+*.svg
+*.iwd
+*.dll
+*.exe
+*.zip
+*.frames
+*.lnk
